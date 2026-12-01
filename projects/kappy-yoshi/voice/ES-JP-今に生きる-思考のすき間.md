@@ -3,7 +3,7 @@
 - 用途：YouTube動画の**先生ご自身の声での吹き替え**、ショート、Instagramのリール
 - 元の講話：[transcripts/ref-今に生きる-習慣と思考のすき間-ES.md](../transcripts/ref-今に生きる-習慣と思考のすき間-ES.md)
 - 整理ノート：[notes/ref-今に生きる-習慣と思考のすき間.md](../notes/ref-今に生きる-習慣と思考のすき間.md)
-- 直し方：自動文字起こしの誤りを直し、**話し言葉のまま**読みやすく整えた。内容は足していない。スペイン語はスペイン本国の言い方（tú）にそろえた
+- 直し方：自動文字起こしの誤りを直し、**話し言葉のまま**読みやすく整えた。内容は足していない（ただし「左＝Googleマップの最短ルート」の説明は、先生ご本人の補足で追加）。スペイン語はスペイン本国の言い方（tú）にそろえた
 - 読み上げの目安：スペイン語・日本語ともに約3分
 - 「／」は息つぎの目安、空行は少し間をとる場所
 
@@ -49,7 +49,9 @@
 > Esos hábitos son útiles, / pero también pueden limitarnos.
 >
 > Por ejemplo: / al salir de la clínica, / casi todos giramos a la izquierda, / sin pensarlo.
-> ¿Y si un día decides ir a la derecha? / Aunque cueste un poco más.
+> ¿Por qué? / Porque Google Maps dice que es el camino más corto.
+> Pero en esa decisión / no están ni tu ánimo / ni lo que a ti te sienta bien.
+> ¿Y si un día eliges lo que te apetece, / y vas a la derecha? / Aunque cueste un poco más.
 > Esa pequeña acción consciente / puede transformar tu forma de vivir.
 
 **JP**
@@ -58,7 +60,9 @@
 > 習慣は便利です。／でも、私たちを縛ってしまうこともあります。
 >
 > たとえば、／クリニックを出ると、／ほとんどの人が、何も考えずに左へ曲がります。
-> もしある日、右へ行ってみたら？／少し遠回りになっても。
+> なぜでしょう？／Googleマップが、それが最短ルートだと言うからです。
+> でもその選び方には、／自分の気分も、／自分の心地よさも、入っていません。
+> もしある日、自分の気分を優先して、／右へ行ってみたら？／少し遠回りになっても。
 > その小さな、意識した一歩が、／生き方を変えていきます。
 
 ### 4. 反応も習慣
@@ -132,15 +136,17 @@
 ## B. ショート用（30〜45秒）
 
 **ES**
-> Al salir de la clínica, / casi todos giran a la izquierda. / Sin pensarlo.
-> Hoy, / prueba a la derecha.
+> Al salir de la clínica, / casi todos giran a la izquierda. / Porque lo dice Google Maps.
+> El camino más corto. / Pero ahí no está lo que tú sientes.
+> Hoy, / elige lo que te apetece. / Prueba a la derecha.
 >
 > Entre un pensamiento y otro / hay un pequeño espacio.
 > Ahí está tu libertad.
 
 **JP**
-> クリニックを出ると、／ほとんどの人が左へ曲がります。／何も考えずに。
-> 今日は、／右へ行ってみてください。
+> クリニックを出ると、／ほとんどの人が左へ曲がります。／Googleマップがそう言うから。
+> 最短ルート。／でもそこには、あなたの気持ちが入っていません。
+> 今日は、／自分の気分を優先して、／右へ行ってみてください。
 >
 > 思考と思考のあいだには、／小さなすき間があります。
 > そこに、あなたの自由があります。
@@ -154,6 +160,8 @@
 | 思考と思考のあいだに、小さなすき間がある | Entre un pensamiento y otro hay un pequeño espacio. |
 | そこに自由がある | Ahí está tu libertad. |
 | 今日は右へ | Hoy, a la derecha. |
+| 最短ルートには、あなたの気持ちが入っていない | En el camino más corto no está lo que tú sientes. |
+| 効率より、自分の心地よさを選ぶ | Elige lo que te sienta bien, no solo lo más rápido. |
 | この反応は、本当に必要？ | ¿Es necesaria esta reacción? |
 | この習慣は、本当に私のためになっている？ | ¿Este hábito me hace bien de verdad? |
 | 生きていてよかった、と感謝する | Agradecer, simplemente, estar vivos. |
