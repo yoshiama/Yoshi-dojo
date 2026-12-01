@@ -3,7 +3,7 @@
 - 用途：YouTube動画の**先生ご自身の声での吹き替え**、ショート、Instagramのリール
 - 元の講話：[transcripts/ref-今に生きる-習慣と思考のすき間-ES.md](../transcripts/ref-今に生きる-習慣と思考のすき間-ES.md)
 - 整理ノート：[notes/ref-今に生きる-習慣と思考のすき間.md](../notes/ref-今に生きる-習慣と思考のすき間.md)
-- 直し方：自動文字起こしの誤りを直し、**話し言葉のまま**読みやすく整えた。内容は足していない（ただし「左＝Googleマップの最短ルート」の説明は、先生ご本人の補足で追加）。スペイン語はスペイン本国の言い方（tú）にそろえた
+- 直し方：自動文字起こしの誤りを直し、**話し言葉のまま**読みやすく整えた。内容は足していない（ただし「左＝Googleマップの最短ルート」の説明は、先生ご本人の補足で追加）。スペイン語は**中南米にも通じる中立的な言い方**（tú、vosotrosは使わない）にそろえた
 - 読み上げの目安：スペイン語・日本語ともに約3分
 - 「／」は息つぎの目安、空行は少し間をとる場所
 
@@ -50,8 +50,8 @@
 >
 > Por ejemplo: / al salir de la clínica, / casi todos giramos a la izquierda, / sin pensarlo.
 > ¿Por qué? / Porque Google Maps dice que es el camino más corto.
-> Pero en esa decisión / no están ni tu ánimo / ni lo que a ti te sienta bien.
-> ¿Y si un día eliges lo que te apetece, / y vas a la derecha? / Aunque cueste un poco más.
+> Pero en esa decisión / no están ni tu ánimo / ni lo que a ti te hace bien.
+> ¿Y si un día eliges lo que tienes ganas de hacer, / y vas a la derecha? / Aunque cueste un poco más.
 > Esa pequeña acción consciente / puede transformar tu forma de vivir.
 
 **JP**
@@ -69,7 +69,7 @@
 
 **ES**
 > Muchas de nuestras reacciones / también son hábitos.
-> Si alguien choca contra tu coche, / la reacción habitual es enfadarse.
+> Si alguien choca tu auto, / la reacción habitual es enfadarse.
 > Pero también podemos elegir / agradecer, simplemente, / estar vivos.
 >
 > Si nos tomamos un momento para parar, / encontramos nuestras propias respuestas.
@@ -138,7 +138,7 @@
 **ES**
 > Al salir de la clínica, / casi todos giran a la izquierda. / Porque lo dice Google Maps.
 > El camino más corto. / Pero ahí no está lo que tú sientes.
-> Hoy, / elige lo que te apetece. / Prueba a la derecha.
+> Hoy, / elige lo que tienes ganas de hacer. / Prueba a la derecha.
 >
 > Entre un pensamiento y otro / hay un pequeño espacio.
 > Ahí está tu libertad.
@@ -161,7 +161,7 @@
 | そこに自由がある | Ahí está tu libertad. |
 | 今日は右へ | Hoy, a la derecha. |
 | 最短ルートには、あなたの気持ちが入っていない | En el camino más corto no está lo que tú sientes. |
-| 効率より、自分の心地よさを選ぶ | Elige lo que te sienta bien, no solo lo más rápido. |
+| 効率より、自分の心地よさを選ぶ | Elige lo que te hace bien, no solo lo más rápido. |
 | この反応は、本当に必要？ | ¿Es necesaria esta reacción? |
 | この習慣は、本当に私のためになっている？ | ¿Este hábito me hace bien de verdad? |
 | 生きていてよかった、と感謝する | Agradecer, simplemente, estar vivos. |

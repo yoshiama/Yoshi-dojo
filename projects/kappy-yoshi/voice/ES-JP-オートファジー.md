@@ -4,7 +4,7 @@
 - 元の講話（約23分）：[transcripts/03-オートファジー-細胞を若返らせる.md](../transcripts/03-オートファジー-細胞を若返らせる.md)
 - 整理ノート：[notes/03-オートファジー-細胞を若返らせる.md](../notes/03-オートファジー-細胞を若返らせる.md)
 - 直し方：誤変換を直し、言いよどみを整理して**約6分の本編**に縮めた。内容は講話にあるものだけ。**発信時の注意に当たる部分（「薬が病気を作る」、タバコの例）は外した**
-- スペイン語はスペイン本国の言い方（tú）
+- スペイン語は**中南米にも通じる中立的な言い方**（tú、vosotrosは使わない。camarones、hongos、carbohidratos など）
 - 「／」は息つぎの目安、空行は少し間をとる場所
 
 ---
@@ -126,13 +126,13 @@
 > El músculo es tu cuenta de ahorros.
 >
 > Segundo: / el orden de los alimentos.
-> Primero la ensalada, / luego la proteína / y al final los hidratos. / Que el azúcar en sangre suba despacio.
+> Primero la ensalada, / luego la proteína / y al final los carbohidratos. / Que el azúcar en sangre suba despacio.
 >
 > Tercero: / no pasarse con el ejercicio.
 > Demasiado ejercicio produce radicales libres / que dañan las células.
 > Caminar. / Apretar un músculo unos segundos y soltar. / Sin quedarte sin aliento, / quince minutos al día. / Es suficiente.
 >
-> Y en la mesa: / natto, miso, salsa de soja, queso, setas shiitake. / Té verde. / Salmón, gambas, huevas. / Uvas.
+> Y en la mesa: / natto, miso, salsa de soya, queso, hongos shiitake. / Té verde. / Salmón, camarones, hueva de pescado. / Uvas.
 > En la mesa japonesa / y en la mediterránea / hay muchas pistas.
 
 ### 6. 結び：楽しむ
@@ -192,7 +192,7 @@
 > 順番を変えるだけで、血糖値はゆっくり上がります。
 
 **ES**
-> Ensalada, proteína y, al final, los hidratos.
+> Ensalada, proteína y, al final, los carbohidratos.
 > Solo con cambiar el orden, el azúcar en sangre sube despacio.
 
 ---
@@ -206,7 +206,7 @@
 | 年をとると、ブレーキがかかる | Con la edad, la autofagia frena. |
 | お腹がグーッと鳴ってから食べる | Come cuando tu estómago suene. |
 | 筋肉は貯金 | El músculo es tu cuenta de ahorros. |
-| サラダ、タンパク質、最後に糖質 | Ensalada, proteína y, al final, los hidratos. |
+| サラダ、タンパク質、最後に糖質 | Ensalada, proteína y, al final, los carbohidratos. |
 | 息が上がらない運動で十分 | Basta con moverte sin quedarte sin aliento. |
 | 嫌々食べても、元気にならない | Comer a disgusto no te da energía. |
 | 暑い日のアイスはおいしい。その幸せも大切 | Un helado en un día de calor: esa felicidad también cuenta. |
