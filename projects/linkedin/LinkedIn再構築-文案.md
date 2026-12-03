@@ -1,0 +1,228 @@
+# LinkedIn再構築 ― 文案（英・西・日）
+
+- 元の計画：「LinkedIn再構築プロジェクト（YOSHI事業）」（2026-12-03 先生共有）→ 末尾に要点を保存
+- 守ること：選手名・クラブ名は出さない（「プロサッカー選手のケア」まで）／「治る・cure・curar」は使わない／スペイン語は意味が一つに決まる言葉で／実写・専門家トーン（Kappyは使わない）
+- 【 】の部分は先生に確認して埋める（年・肩書きなど、資料で確かめられなかったもの）
+
+---
+
+## 1. 見出し（Headline）
+
+**EN**
+> Japanese Body Specialist | 27 years | Recovery & Conditioning for Athletes and Executives | Founder of YOSHI SPORTS & Clínica de Yoshi | Author
+
+**ES**
+> Especialista japonés en el cuerpo | 27 años de experiencia | Recuperación y preparación física para deportistas y directivos | Fundador de YOSHI SPORTS y Clínica de Yoshi | Autor
+
+**JA**
+> 日本人ボディスペシャリスト｜経験27年｜アスリートと経営者の回復とコンディショニング｜YOSHI SPORTS・Clínica de Yoshi 創業者｜著者
+
+---
+
+## 2. 自己紹介（About）
+構成：物語 → 実績 → 今できること → 連絡先（各言語 約1,500字以内。LinkedInの上限は2,600字）
+
+### EN
+> I came to Spain at 20 to play football. I stayed to take care of the people who play it.
+>
+> After studying sports medicine at Waseda University, completing human anatomy dissection training at the University of Pittsburgh and training at Beijing University of Chinese Medicine, I opened my clinic in Madrid in 2006. Since then I have carried out more than 30,000 treatments, and I was one of the early practitioners of Kinesio Taping in Spain.
+>
+> Along the way I learned something the hard way: a body under constant pressure does not perform better — it stops. Today my work combines Japanese seitai and shiatsu with sports science to help the body recover, move freely and stay ready.
+>
+> **What I do now**
+> • Recovery and conditioning for professional athletes, including professional footballers
+> • Conditioning for executives and leaders who travel and decide under pressure
+> • TEAM CARE programmes for clubs (physio and performance departments)
+> • Talks on Japanese wellness, recovery and the Body Intelligence Quotient (BQ)
+>
+> I am also the author of a book about burnout, recovery and life in Madrid, published in Japanese and Spanish.
+>
+> **Contact:** message me here, or visit shiatsuyoshi.com · YOSHI SPORTS · yoshi915.substack.com
+
+### ES
+> Llegué a España a los 20 años para jugar al fútbol. Me quedé para cuidar a quienes lo juegan.
+>
+> Estudié medicina deportiva en la Universidad de Waseda, hice prácticas de disección anatómica en la Universidad de Pittsburgh y me formé en la Universidad de Medicina China de Pekín. En 2006 abrí mi clínica en Madrid. Desde entonces he realizado más de 30.000 sesiones y fui uno de los primeros profesionales del Kinesio Taping en España.
+>
+> En el camino aprendí algo de la forma más dura: un cuerpo bajo presión constante no rinde más, se detiene. Hoy combino el seitai y el shiatsu japoneses con la ciencia del deporte para ayudar al cuerpo a recuperarse, moverse con libertad y estar preparado.
+>
+> **Lo que hago hoy**
+> • Recuperación y preparación física para deportistas profesionales, entre ellos futbolistas profesionales
+> • Preparación física para directivos que viajan y toman decisiones bajo presión
+> • Programas TEAM CARE para clubes (departamentos de fisioterapia y rendimiento)
+> • Charlas sobre bienestar japonés, recuperación y el Coeficiente de Inteligencia Corporal (BQ)
+>
+> También soy autor de un libro sobre el agotamiento, la recuperación y la vida en Madrid, publicado en japonés y en español.
+>
+> **Contacto:** escríbeme por aquí o visita shiatsuyoshi.com · YOSHI SPORTS · yoshi915.substack.com
+
+### JA
+> 20歳のとき、サッカーをするためにスペインへ来ました。そして、サッカーをする人たちの体を支えるために、ここに残りました。
+>
+> 早稲田大学でスポーツ医学を学び、ピッツバーグ大学で人体解剖実習、北京中医薬大学で研修を受けたあと、2006年にマドリードでクリニックを開業。これまでに3万人以上を施術し、スペインでキネシオテーピングを広めた先駆けの一人です。
+>
+> その途中で、身をもって学んだことがあります。休みなく追い込まれた体は、パフォーマンスが上がるのではなく、止まってしまう。いまは日本の整体・指圧とスポーツ科学を組み合わせ、体が回復し、自由に動き、いつでも力を出せる状態を支えています。
+>
+> **いまできること**
+> ・プロのアスリート（プロサッカー選手を含む）の回復とコンディショニング
+> ・移動が多く、重圧の中で判断する経営者・リーダーのコンディショニング
+> ・クラブ向けプログラム「TEAM CARE」（フィジオ・パフォーマンス部門と連携）
+> ・日本のウェルネス、回復、BQ（身体知能指数）についての講演
+>
+> 燃え尽きからの回復とマドリードでの人生を書いた本を、日本語とスペイン語で出版しています。
+>
+> **ご連絡**：LinkedInのメッセージ、または shiatsuyoshi.com・YOSHI SPORTS・yoshi915.substack.com から
+
+---
+
+## 3. 職歴（Experience）
+
+| 肩書き（EN / ES / JA） | 組織 | 期間 | 説明（EN／ES） |
+|---|---|---|---|
+| Founder & Head Therapist / Fundador y terapeuta principal / 創業者・院長 | Clínica de Yoshi（Madrid） | 2006 – 現在 | EN: Japanese seitai and shiatsu clinic in Madrid. 30,000+ treatments. Recovery, posture and conditioning for athletes, professionals and families. ／ ES: Clínica de seitai y shiatsu japonés en Madrid. Más de 30.000 sesiones. Recuperación, postura y preparación física para deportistas, profesionales y familias. |
+| Founder / Fundador / 創業者 | YOSHI SPORTS | 【開始年月】– 現在 | EN: Conditioning, recovery and mental focus for athletes — from elite professionals to weekend runners. ／ ES: Preparación física, recuperación y enfoque mental para deportistas, desde profesionales de élite hasta corredores de fin de semana. |
+| Therapist for professional athletes / Terapeuta de deportistas profesionales / プロアスリートの施術 | 【フリーランス／所属先は書かない】 | 【期間】 | EN: Recovery and conditioning for professional footballers and international athletes, including travel with teams. ／ ES: Recuperación y preparación física para futbolistas profesionales y deportistas internacionales, incluidos viajes con equipos. |
+| Executive conditioning / Preparación física para directivos / 経営者のコンディショニング | 【フリーランス】 | 【期間】 | EN: On-site conditioning for executives during international business trips. ／ ES: Preparación física en viajes internacionales de negocios para directivos. |
+| Kinesio Taping Instructor / Instructor de Kinesio Taping / キネシオテーピング講師 | 【認定団体名】 | 【期間】 | EN: Certified instructor; trained physiotherapists working in professional sport. ／ ES: Instructor certificado; formación de fisioterapeutas del deporte profesional. |
+| Author / Autor / 著者 | 自費出版（Kindle・ペーパーバック） | 2026 – | EN: Book on burnout, recovery and life in Madrid (Japanese and Spanish editions; English edition "YURUMU — The Art of Letting Go" in progress). ／ ES: Libro sobre el agotamiento, la recuperación y la vida en Madrid (ediciones en japonés y español; edición en inglés en preparación). |
+
+## 4. 学歴・研修（Education）
+| 学校 | 内容 | 期間 |
+|---|---|---|
+| Waseda University（早稲田大学） | Sports Medicine（スポーツ医学専攻） | 【年】 |
+| University of Pittsburgh | Human anatomy dissection training（人体解剖実習） | 【年】 |
+| Beijing University of Chinese Medicine（北京中医薬大学） | Training in Traditional Chinese Medicine（研修） | 【年】 |
+
+## 5. 「注目」欄（Featured）
+1. 本（Amazonのリンク：日本語版・スペイン語版）
+2. YOSHI SPORTS の公式サイト
+3. shiatsuyoshi.com
+4. Substack（yoshi915.substack.com）
+5. にほんご医療マップ（nihongo-iryo.com）の掲載ページ
+
+---
+
+## 6. 最初の投稿（自己紹介の物語）の下書き
+
+### EN（主）
+> I came to Spain at 20 with one dream: to become a professional footballer.
+>
+> That dream ended. But Spain stayed.
+>
+> I went back to Japan, studied sports medicine, trained in anatomy and Chinese medicine, and returned to Madrid with a new goal: to take care of the people who play.
+>
+> In 2006 I opened a small clinic in Madrid. For years I worked from morning to night, believing that more effort always meant better results.
+>
+> Then my own body stopped me.
+>
+> That was the most important lesson of my career: a body under constant pressure does not perform better. It needs space to recover — and so does the mind.
+>
+> Today, after more than 30,000 treatments, I work with professional athletes, executives and families, combining Japanese seitai and shiatsu with sports science.
+>
+> I am rebuilding my presence here to share what I have learned about recovery, performance and Japanese wellness.
+>
+> If you work in professional sport, in a company that cares about its people, or you organise talks — I would be glad to connect.
+>
+> #Recovery #SportsPerformance #JapaneseWellness #Madrid
+
+### ES
+> Llegué a España a los 20 años con un sueño: ser futbolista profesional.
+>
+> Ese sueño terminó. Pero España se quedó conmigo.
+>
+> Volví a Japón, estudié medicina deportiva, me formé en anatomía y en medicina china, y regresé a Madrid con un nuevo objetivo: cuidar a quienes juegan.
+>
+> En 2006 abrí una pequeña clínica en Madrid. Durante años trabajé de la mañana a la noche, convencido de que más esfuerzo siempre daba mejores resultados.
+>
+> Hasta que mi propio cuerpo me detuvo.
+>
+> Fue la lección más importante de mi carrera: un cuerpo bajo presión constante no rinde más. Necesita espacio para recuperarse, y la mente también.
+>
+> Hoy, después de más de 30.000 sesiones, trabajo con deportistas profesionales, directivos y familias, combinando el seitai y el shiatsu japoneses con la ciencia del deporte.
+>
+> Vuelvo a LinkedIn para compartir lo que he aprendido sobre recuperación, rendimiento y bienestar japonés.
+>
+> Si trabajas en el deporte profesional, en una empresa que cuida a su gente u organizas charlas, me encantará conectar contigo.
+
+### JA
+> 20歳のとき、プロサッカー選手になる夢を持ってスペインへ来ました。
+> その夢は終わりました。でも、スペインは私の中に残りました。
+> 日本に戻ってスポーツ医学を学び、解剖学と中医学を修め、「プレーする人を支える」という新しい目標を持ってマドリードに戻りました。
+> 2006年、マドリードで小さなクリニックを開業。何年も朝から晩まで働き、努力すればするほど結果が出ると信じていました。
+> そして、自分の体に止められました。
+> それが、私の仕事人生でいちばん大切な学びです。休みなく追い込まれた体は、力を発揮できない。回復のための余白が必要で、それは心も同じです。
+> 3万人以上を施術してきた今、プロのアスリート、経営者、家族を、日本の整体・指圧とスポーツ科学を組み合わせて支えています。
+> 回復、パフォーマンス、日本のウェルネスについて学んできたことを、ここで分かち合っていきます。
+
+---
+
+## 7. 投稿テンプレート（3テーマ・週2回で交互に）
+
+### ① 現場の知見（例：試合後の回復、経営者の疲れと姿勢）
+```
+【1行目：現場で見た具体的な場面（選手名・クラブ名は出さない）】
+例）After a match, the first thing I check is not the legs. It's the breathing.
+
+【2〜4行：なぜそうするのか（体の仕組みを一つだけ）】
+
+【5〜6行：明日からできる小さなこと（1つ）】
+
+【最後：問いかけ】
+例）What is the first thing you check after a hard day?
+
+#Recovery #SportsPerformance
+```
+
+### ② Japanese wellness／BQ
+```
+【1行目：日本語の言葉や考え方（漢字一文字でも）】
+例）In Japanese, "busy" (忙) is written with "heart" and "lose".
+
+【2〜4行：その意味と、体・仕事への応用】
+
+【5行：BQ（身体知能指数）や Yoshi Dojo アプリへのつなぎ（毎回でなくてよい）】
+
+【最後：問いかけ】
+
+#JapaneseWellness #BQ #Leadership
+```
+
+### ③ 起業の物語（20歳でスペインへ）
+```
+【1行目：物語の一場面（時と場所）】
+例）2006, Madrid. My clinic had no patients for months.
+
+【2〜5行：そのとき何を考え、何をしたか】
+
+【6行：そこから学んだこと（一文）】
+
+【最後：読む人への問い、または「続きは Substack で」】
+
+#Entrepreneurship #Madrid #Resilience
+```
+
+### 書くときの約束
+- Substackの記事を短くして流用してよい（1投稿 1,300字以内が読みやすい）
+- 「治る」「cure」「curar」は使わない →「回復を支える」「support recovery」「ayudar a recuperarse」
+- スペイン語は意味が一つに決まる言葉で。感謝を書くときは、理由と結果まで書く
+- 選手名・クラブ名は出さない
+
+---
+
+## 8. 確認したいこと（先生へ）
+- YOSHI SPORTS の開始年月、学歴・研修の年
+- キネシオテーピングの認定団体名と、講師としての期間
+- 「経験27年」の数え方（どの年から？）
+- 自己紹介の「自分の体に止められた」（著書の体験）をLinkedInに入れてよいか。プロ向けの場なので、やわらかい表現にしてある
+- 経営者の出張帯同を「経歴」に書いてよいか（会社名は書かない）
+
+---
+
+## 元の計画の要点（2026-12-03 先生共有）
+- 目的：LinkedInを「決める立場の人」（クラブ・企業・講演主催者・出版社）から信頼される場に。Instagram＝一般向け、Substack/note＝読者向け、LinkedIn＝決める立場の人向け
+- 狙う相手：プロクラブのフィジオ／パフォーマンス部門、マドリードの日系企業・駐在員・日本人会、企業の福利厚生担当、講演主催者・出版社、海外の理学療法士
+- 方針：個人プロフィールが主役（会社ページは後回し）、英語メイン＋西・日、1人1アカウント、実写・専門家トーン
+- 信頼の証拠：本、YOSHI SPORTS、shiatsuyoshi.com、Substack、にほんご医療マップ（マドリードで日本語対応1件のみ。分類を「指圧・整体」に変更依頼を検討）、早稲田・ピッツバーグ・北京、2006年開業、施術30,000人以上、キネシオテーピングの先駆け
+- ロードマップ：1日目 ログイン・写真2枚（白衣の顔写真＋カバー画像）→ 2日目 名前・見出し・場所・短いURL → 3日目 自己紹介・職歴・学歴・資格 → 4日目 注目欄 → 5日目 西・日プロフィール → 2週目 最初の100人とつながる → 3週目〜 週2回発信（3テーマ交互）。2か月続いたら会社ページ・ニュースレターを検討
+- 商品：TEAM CARE（クラブ向け）、経営者のコンディショニング、講演
+- 数字（月1回）：プロフィール閲覧数、メッセージ数、実際の問い合わせ数
