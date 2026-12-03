@@ -95,12 +95,21 @@
 
 ## 5. 「注目」欄（Featured）
 1. 本（Amazonのリンク：日本語版・スペイン語版）
-2. YOSHI SPORTS の公式サイト
-3. shiatsuyoshi.com
+2. **YOSHI SPORTS**（https://yoshisportsys.com）― 金と水色の「YS」ロゴ、「PREPARE. PERFORM. RECOVER.」「Athlete Care & Performance · Madrid」。プロクラブ向けの入口として一番上に置いてもよい
+3. Clínica de Yoshi（https://www.shiatsuyoshi.com）
 4. Substack（yoshi915.substack.com）
 5. にほんご医療マップ（nihongo-iryo.com）の掲載ページ
 
 ---
+
+## 5-2. 写真・画像（2026-12-03）
+| 用途 | 素材 | 出どころ |
+|---|---|---|
+| プロフィール写真（おすすめ） | 白衣の顔写真（無地の背景） | shiatsuyoshi.com `/images/yoshi_1.jpg` |
+| 注目欄・自己紹介の投稿 | 白衣＋後ろに賞状・資格の額 | shiatsuyoshi.com `/images/yoshi-terapeuta.webp` |
+| カバー画像（案） | YOSHI SPORTSのロゴ＋「PREPARE. PERFORM. RECOVER.」、左はプロフィール写真用に空ける（1584×396） | yoshisportsys.com のロゴ・OG画像から作成 |
+| TEAM CAREの紹介など | 施術室の写真 | shiatsuyoshi.com `/images/sala-tratamiento.webp` |
+※ 写真は公開中のリポジトリには入れない（必要なときにHPから取る）
 
 ## 6. 最初の投稿（自己紹介の物語）の下書き
 
