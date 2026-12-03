@@ -112,7 +112,7 @@
 2. **YOSHI SPORTS**（https://yoshisportsys.com）― 金と水色の「YS」ロゴ、「PREPARE. PERFORM. RECOVER.」「Athlete Care & Performance · Madrid」。プロクラブ向けの入口として一番上に置いてもよい
 3. Clínica de Yoshi（https://www.shiatsuyoshi.com）
 4. Substack（yoshi915.substack.com）
-5. にほんご医療マップ（nihongo-iryo.com）の掲載ページ
+5. ~~にほんご医療マップ~~ → 載せない（2026-12-03 先生判断：マップ上で「国家資格ではない」などと書かれているため）
 
 ---
 
