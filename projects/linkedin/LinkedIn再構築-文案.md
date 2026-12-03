@@ -9,13 +9,13 @@
 ## 1. 見出し（Headline）
 
 **EN**
-> Japanese Body Specialist | 27 years | Recovery & Conditioning for Athletes and Executives | Founder of YOSHI SPORTS & Clínica de Yoshi | Author
+> Japanese Body Specialist | Treating athletes since 2000 | Recovery & Conditioning for Athletes and Executives | Founder of YOSHI SPORTS & Clínica de Yoshi | Author
 
 **ES**
-> Especialista japonés en el cuerpo | 27 años de experiencia | Recuperación y preparación física para deportistas y directivos | Fundador de YOSHI SPORTS y Clínica de Yoshi | Autor
+> Especialista japonés en el cuerpo | Cuidando deportistas desde 2000 | Recuperación y preparación física para deportistas y directivos | Fundador de YOSHI SPORTS y Clínica de Yoshi | Autor
 
 **JA**
-> 日本人ボディスペシャリスト｜経験27年｜アスリートと経営者の回復とコンディショニング｜YOSHI SPORTS・Clínica de Yoshi 創業者｜著者
+> 日本人ボディスペシャリスト｜2000年から施術｜アスリートと経営者の回復とコンディショニング｜YOSHI SPORTS・Clínica de Yoshi 創業者｜著者
 
 ---
 
@@ -236,7 +236,7 @@
 - ~~YOSHI SPORTSの開始年月~~ → 2026年9月（アスリートのケアは2006年から）
 - ~~学歴・研修の年~~ → 早稲田1996年入学・1998〜2001年スペイン留学・2003年3月卒業（たぶん）、ピッツバーグと北京は2001〜2003年の復学中、陳先生に2001年から師事
 - ~~キネシオテーピング~~ → 日本のキネシオテーピング協会で2004〜2005年（講師・教材づくり・ヨーロッパ展開）、2005年にマドリードへ
-- 「経験27年」の数え方：まだ確認中（1999年から？）
+- ~~「経験27年」の数え方~~ → 2000年9月ごろから施術を開始（2026年12月時点で約26年）。見出しは毎年直さなくてよいよう「2000年から」と書く
 - ~~「自分の体に止められた」~~ → 書いてよい（パニック障害、心のケアも強み）
 - ~~経営者の出張帯同~~ → 会社名・人物が特定できない形でOK
 - ~~プロ選手のケア~~ → サッカー日本代表（男子・女子）、スペイン1部（男子・女子）の選手、と書いてよい
