@@ -24,7 +24,7 @@
 ※ 2026-12-03 先生の回答を反映：燃え尽き（パニック障害）の体験は書いてよい／心のケアも強み／日本代表（男女）とスペイン1部（男女）の選手のケア経験は書いてよい（選手名・クラブ名は出さない）
 
 ### EN
-> I came to Spain at 20 to play football. I stayed to take care of the people who play it.
+> I came to Spain at 20 to play football. Years later, I came back to take care of the people who play it.
 >
 > I studied sports medicine at Waseda University, completed human anatomy dissection training at the University of Pittsburgh and trained at Beijing University of Chinese Medicine. I then worked with the Kinesio Taping Association in Japan as an instructor, creating new content and helping expand it into Europe. In 2005 I moved to Madrid, and in 2006 I opened my clinic. Since then I have carried out more than 30,000 treatments.
 >
@@ -44,7 +44,7 @@
 > **Contact:** message me here, or visit yoshisportsys.com · shiatsuyoshi.com · yoshi915.substack.com
 
 ### ES
-> Llegué a España a los 20 años para jugar al fútbol. Me quedé para cuidar a quienes lo juegan.
+> Llegué a España a los 20 años para jugar al fútbol. Años después, volví para cuidar a quienes lo juegan.
 >
 > Estudié medicina deportiva en la Universidad de Waseda, hice prácticas de disección anatómica en la Universidad de Pittsburgh y me formé en la Universidad de Medicina China de Pekín. Después trabajé en la Asociación de Kinesio Taping de Japón como instructor, creando nuevos contenidos y ayudando a su expansión en Europa. En 2005 me mudé a Madrid y en 2006 abrí mi clínica. Desde entonces he realizado más de 30.000 sesiones.
 >
@@ -64,7 +64,7 @@
 > **Contacto:** escríbeme por aquí o visita yoshisportsys.com · shiatsuyoshi.com · yoshi915.substack.com
 
 ### JA
-> 20歳のとき、サッカーをするためにスペインへ来ました。そして、サッカーをする人たちの体を支えるために、ここに残りました。
+> 20歳のとき、サッカーをするためにスペインへ来ました。そして、サッカーをする人たちの体を支えるために、ここに戻ってきました。
 >
 > 2000年からアスリートの施術をしています。早稲田大学でスポーツ医学を学び、ピッツバーグ大学で人体解剖実習、北京中医薬大学で研修を受けました。その後、日本のキネシオテーピング協会で講師として、新しい教材づくりやヨーロッパへの展開に携わり、2005年にマドリードへ。2006年にクリニックを開業し、これまでに3万回以上の施術を行ってきました。
 >
@@ -130,7 +130,7 @@
 ### EN（主）
 > I came to Spain at 20 with one dream: to become a professional footballer.
 >
-> That dream ended. But Spain stayed.
+> That dream ended. But Spain stayed in my heart.
 >
 > I went back to Japan, studied sports medicine, trained in anatomy and Chinese medicine, and returned to Madrid with a new goal: to take care of the people who play.
 >
@@ -151,7 +151,7 @@
 ### ES
 > Llegué a España a los 20 años con un sueño: ser futbolista profesional.
 >
-> Ese sueño terminó. Pero España se quedó conmigo.
+> Ese sueño terminó. Pero España se quedó en mi corazón.
 >
 > Volví a Japón, estudié medicina deportiva, me formé en anatomía y en medicina china, y regresé a Madrid con un nuevo objetivo: cuidar a quienes juegan.
 >
@@ -169,7 +169,7 @@
 
 ### JA
 > 20歳のとき、プロサッカー選手になる夢を持ってスペインへ来ました。
-> その夢は終わりました。でも、スペインは私の中に残りました。
+> その夢は終わりました。でも、スペインはずっと心に残っていました。
 > 日本に戻ってスポーツ医学を学び、解剖学と中医学を修め、「プレーする人を支える」という新しい目標を持ってマドリードに戻りました。
 > 2006年、マドリードで小さなクリニックを開業。何年も朝から晩まで働き、努力すればするほど結果が出ると信じていました。
 > そして、パニック障害になり、自分の体に止められました。
