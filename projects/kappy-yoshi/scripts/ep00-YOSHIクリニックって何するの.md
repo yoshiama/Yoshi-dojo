@@ -2,7 +2,7 @@
 
 - 2026-12-06 先生の案：**3つの関係（秘伝・サムライリセット・トリートメント）＋禅を、Kappyと一緒に紹介する入口の動画**。ここから、困りごと別の動画・毎日の12分・本・Threadsへつなぐ
 - 位置づけ：チャンネルの「はじめに見る1本」。再生リストの先頭、チャンネルのトップ（新しい人向けの予告編）に置く
-- 長さの目安：約6〜7分（ショート4本を切り出す）
+- 長さの目安：約7〜8分（ショート4本を切り出す）
 - 土台：[YOSHI METHOD 全体の体系と目次](../../yoshi-method/YOSHI-METHOD-全体の体系と目次.md)
 - 収録の形：**KappyはAIの声**（[第1話](ep01-パイロット台本.md)の「AI音声版の作り方」と同じ）。先生は実写で、Kappyの声に答える
 - 言語：スペイン語版（中南米にも通じる言い方）と日本語版を別々に収録
@@ -17,6 +17,12 @@
 
 「病院は消防隊、YOSHIクリニックは家づくり」（これまでの言い方）とそのままつながる。
 
+### 12/6 追加した考え（先生）
+- 手法はそれぞれ**独立**。でも、いろんな手法で**1つの家を建て直す**。どこかが整えば、ほかも動く
+- **土地（禅）は前提**。サムライリセットは**中枢から末端へ**、トリートメントは**末端から中枢へ**
+- **患者さんと一緒に家を見直し、手入れしていく姿勢がYOSHI**（「窓とドアだと思っていたら、実は土地だった」）
+- 画面には、インスタ固定用の墨絵の家（`../../yoshi-method/instagram/casa/casa-1〜7.png`）をそのまま使う。各パートの冒頭で、その部分が朱色になった絵を出す
+
 ---
 
 ## 構成
@@ -29,7 +35,8 @@
 | 3 | 2:20–3:30 | 秘伝（設計図） | 腕は胸鎖関節から | S2 |
 | 4 | 3:30–4:30 | サムライリセット（柱） | ゼロポジション「イー」 | S3 |
 | 5 | 4:30–5:30 | トリートメント（窓とドア） | 背中で手が組める？ | S4 |
-| 6 | 5:30–6:30 | クリニックの役割と次の動画 | 施術＋毎日のセルフケア。困りごと別の動画へ | ― |
+| 5.5 | 5:30–6:30 | すべてはつながっている | 手法は独立、1つの家。一緒に家を見直す | ― |
+| 6 | 6:30–7:30 | クリニックの役割と次の動画 | 施術＋毎日のセルフケア。困りごと別の動画へ | ― |
 
 ---
 
@@ -81,6 +88,16 @@
 | 先生 | 最後は窓とドア。背中で手を組めるかな？ | Por último, puertas y ventanas. ¿Puedes juntar las manos detrás de la espalda? |
 | Kappy（ぐぐっ） | …届かない。パソコンのせいかな。 | … No llego. ¿Será por la computadora? |
 | 先生 | 前腕と、すねには、骨が2本ずつある。二人三脚みたいに一緒に動くはずなのに、スマホやパソコンで片方が止まりがち。そこを毎日少しずつほどくのがトリートメント。無理はしないでね。 | En el antebrazo y en la pierna, abajo de la rodilla, hay dos huesos. Deberían moverse juntos, como en una carrera de tres pies. Con el celular y la compu, uno se queda quieto. La Treatment los libera poco a poco, cada día. Sin forzar. |
+
+### 5.5 すべてはつながっている（12/6 追加）
+| 話す人 | 日本語 | Español |
+|---|---|---|
+| Kappy | じゃあ、4つのうち、どれから直せばいいの？ | Entonces, ¿cuál de las cuatro arreglo primero? |
+| 先生 | それぞれ別の道具なんだけど、直しているのは1つの家。サムライリセットは真ん中から手足へ、トリートメントは手足から真ん中へ。どこかが整うと、ほかも動き出すんだ。 | Son herramientas distintas, pero la casa es una sola. Samurai Reset va del centro hacia afuera; la Treatment, de afuera hacia el centro. Cuando una parte se acomoda, las demás también se mueven. |
+| 先生 | クリニックに来る人は「窓とドア（肩や手首）が悪い」と思って来ることが多い。でも一緒に見ていくと、実は土地が疲れていた、ということもある。 | Mucha gente llega pensando: "el problema está en las puertas y ventanas", un hombro, una muñeca. Pero al revisarlo juntos, a veces descubrimos que el terreno era el que estaba cansado. |
+| 先生 | 「柱はまっすぐ」と思っていても、小さいころからの習慣で、本当のまっすぐを忘れていることもある。 | O crees que tus columnas están derechas… pero con los hábitos de la infancia olvidaste cuál era la recta de verdad. |
+| Kappy | 家の点検みたいだね。 | Es como revisar la casa con un experto. |
+| 先生 | そう。一緒に家を見直して、手入れを続ける。それがYOSHIクリニック。 | Exacto. Revisarla juntos y seguir cuidándola. Eso es la Clínica de Yoshi. |
 
 ### 6. クリニックの役割と次の動画
 | 話す人 | 日本語 | Español |
