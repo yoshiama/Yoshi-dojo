@@ -30,3 +30,4 @@ pill=[('r',(238,615,300,945)),('r',(538,460,588,945)),('r',(838,615,900,945)),('
 door=[('r',(335,690,518,942)),('r',(625,685,818,838))]
 for mk,n,gn in [(ground,'h2',1.35),(blue,'h3',4.0),(pill,'h4',1.35),(door,'h5',1.35)]:
     render(mk,f'{n}.png',gn)
+render(ground+[m for m in blue if m[0] in ('p','r')]+pill+door,'h6.png',1.6)
