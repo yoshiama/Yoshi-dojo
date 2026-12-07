@@ -123,7 +123,7 @@ Soy Yoshi, terapeuta japonés de seitai y shiatsu en Madrid.
 | 棚 | 再生リスト | 英語字幕 |
 |---|---|---|
 | 2 設計図・秘伝 | https://youtube.com/playlist?list=PLu47G4oLaxmfLWDHEKKigxeImUxcGLzD5 | 講話（約14分）：`sources/秘伝-英語字幕.sbv` をYouTubeに公開済み（2026-12-07。英語はAIの吹き替えも付いている）。英語タイトル・説明：`sources/秘伝-英語タイトルと説明.md` |
-| 4 窓とドア・トリートメント | https://youtube.com/playlist?list=PLu47G4oLaxmd-IsXpbIxPElniOB8guBZ5 | 講話（約10分）用を作成済み：`sources/サムライリセット・トリートメント-英語字幕.sbv`（6:47〜7:56に病名あり。LinkedInで見せる前に切るか検討） |
+| 4 窓とドア・トリートメント | https://youtube.com/playlist?list=PLu47G4oLaxmd-IsXpbIxPElniOB8guBZ5 | 講話：病名の所（6:43〜7:57）をカットし、カット版の英語字幕を公開済み（2026-12-07）。英語タイトル・説明：`sources/サムライリセット・トリートメント-英語タイトルと説明.md`。参考文献：宮川眞人『整体学』（彩図社） |
 | 3 柱・サムライリセット（日本語） | https://youtube.com/playlist?list=PLu47G4oLaxmd4bfuWeQ0nxZuD9sau0G6l | 理論の講話：4:58〜5:31をカットし、カット版の英語字幕をYouTubeに公開済み（2026-12-07） |
 | 1 土地・禅 | （まだ） | ― |
 
