@@ -116,3 +116,15 @@ Soy Yoshi, terapeuta japonés de seitai y shiatsu en Madrid.
 - プロフィールやバナーの変更も、文と絵を見せて先生のOKをもらってから（変更は先生がアプリで行う）
 - 医療の言い方：「治る」ではなく「整いやすい」。病名は出さない
 - 選手名・クラブ名は出さない
+
+---
+
+## YouTubeの再生リスト（2026-12-07 先生から）
+| 棚 | 再生リスト | 英語字幕 |
+|---|---|---|
+| 2 設計図・秘伝 | https://youtube.com/playlist?list=PLu47G4oLaxmfLWDHEKKigxeImUxcGLzD5 | 講話（約14分）用を作成済み：`sources/秘伝-英語字幕.sbv` |
+| 4 窓とドア・トリートメント | https://youtube.com/playlist?list=PLu47G4oLaxmd-IsXpbIxPElniOB8guBZ5 | 講話（約10分）用を作成済み：`sources/サムライリセット・トリートメント-英語字幕.sbv`（6:47〜7:56に病名あり。LinkedInで見せる前に切るか検討） |
+| 3 柱・サムライリセット（日本語） | https://youtube.com/playlist?list=PLu47G4oLaxmd4bfuWeQ0nxZuD9sau0G6l | 理論の講話の日本語字幕（.sbv）が届けば作る |
+| 1 土地・禅 | （まだ） | ― |
+
+※ Claudeの環境からはYouTubeを開けないため、リストの中身は先生に教えてもらう。
