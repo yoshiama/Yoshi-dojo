@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0}body{width:1920px;height:1080px;background:#f4efe4;font-family:Montserrat,sans-serif;overflow:hidden}
+h1{position:absolute;left:90px;top:60px;font-weight:900;font-size:78px;color:#1b1b1b}
+h1 span{color:#c8322a}
+.cap{position:absolute;font-weight:800;font-size:44px;color:#1b1b1b;text-align:center;width:760px}
+.small{font-weight:600;font-size:30px;color:#444}
+.bar{position:absolute;left:0;right:0;bottom:0;height:120px;background:#1b1b1b;color:#fff;display:flex;align-items:center;justify-content:center;gap:70px;font-weight:800;font-size:46px}
+.bar b{color:#f08a7f}
+</style></head><body>
+<h1>Baño de asiento: <span>¿cómo me siento?</span></h1>
+<svg width="1920" height="1080" style="position:absolute;left:0;top:0">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc6e8"/><stop offset="1" stop-color="#4f9fd1"/></linearGradient></defs>
+<!-- Panel 1: palangana on floor -->
+<g transform="translate(140,0)">
+ <line x1="0" y1="820" x2="760" y2="820" stroke="#9c9486" stroke-width="6"/>
+ <!-- basin -->
+ <path d="M190 690 L500 690 L470 815 L220 815 Z" fill="#fff" stroke="#1b1b1b" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M206 735 L484 735 L470 812 L222 812 Z" fill="url(#w)"/>
+ <!-- person: squatting/sitting silhouette -->
+ <g fill="#6e6a63">
+  <circle cx="330" cy="330" r="56"/>
+  <path d="M300 395 Q270 520 300 640 L330 740 L420 740 L430 640 Q440 520 380 395 Z"/>
+  <path d="M410 640 Q540 640 590 690 L625 815 L578 815 L548 722 Q480 700 420 700 Z"/>
+  <path d="M370 450 Q470 520 520 600 L500 620 Q440 560 360 500 Z"/>
+ </g>
+ <path d="M290 745 Q385 760 440 745" stroke="#2e7fb8" stroke-width="6" fill="none"/>
+</g>
+<!-- Panel 2: insert on toilet -->
+<g transform="translate(1020,0)">
+ <line x1="0" y1="820" x2="760" y2="820" stroke="#9c9486" stroke-width="6"/>
+ <!-- toilet -->
+ <path d="M200 820 L230 690 L560 690 L520 820 Z" fill="#fff" stroke="#1b1b1b" stroke-width="8" stroke-linejoin="round"/>
+ <rect x="130" y="420" width="70" height="270" rx="12" fill="#fff" stroke="#1b1b1b" stroke-width="8"/>
+ <rect x="180" y="640" width="400" height="50" rx="20" fill="#fff" stroke="#1b1b1b" stroke-width="8"/>
+ <!-- insert -->
+ <path d="M220 640 L540 640 L505 715 L255 715 Z" fill="#fff" stroke="#c8322a" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M236 660 L524 660 L505 712 L255 712 Z" fill="url(#w)"/>
+ <g fill="#6e6a63">
+  <circle cx="330" cy="250" r="56"/>
+  <path d="M300 315 Q275 450 300 580 L320 660 L440 660 L440 580 Q440 450 380 315 Z"/>
+  <path d="M430 590 L600 590 Q630 590 630 620 L640 815 L590 815 L580 650 L430 650 Z"/>
+  <path d="M370 380 Q470 450 520 540 L500 560 Q440 500 360 430 Z"/>
+ </g>
+ <path d="M300 668 Q385 682 450 668" stroke="#2e7fb8" stroke-width="6" fill="none"/>
+</g>
+</svg>
+<div class="cap" style="left:140px;top:850px">Palangana en el suelo</div>
+<div class="cap" style="left:1020px;top:850px">Recipiente sobre el inodoro<div class="small">(se vende en la farmacia)</div></div>
+<div class="cap small" style="left:90px;top:170px;width:900px;text-align:left;color:#2e7fb8;font-weight:800;font-size:36px">💧 El agua solo cubre la zona de la cola</div>
+<div class="bar"><span>🌡️ <b>38 °C</b> · agua tibia</span><span>⏱️ <b>10–15</b> min</span><span><b>2–3</b> veces al día</span></div>
+</body></html>
