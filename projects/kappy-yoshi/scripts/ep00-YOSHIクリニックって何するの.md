@@ -47,7 +47,7 @@
 ### 0. つかみ
 | 話す人 | 日本語 | Español |
 |---|---|---|
-| Kappy（不安そうに） | 先生のクリニックって…ボキボキって骨を鳴らすところ？ちょっとこわいんだけど。 | Doctor, su clínica… ¿es donde le truenan los huesos a uno? Me da un poco de miedo. |
+| Kappy（不安そうに） | 先生のクリニックって…ボキボキって骨を鳴らすところ？ちょっとこわいんだけど。 | Yoshi sensei, su clínica… ¿es donde le truenan los huesos a uno? Me da un poco de miedo. |
 | 先生（笑って） | ボキボキはしないよ。今日は、YOSHIクリニックが何をしているところか、Kappyさんの体で一緒に見てみよう。 | No, nada de tronar huesos. Hoy vamos a descubrir qué hacemos en la Clínica de Yoshi… usando tu propio cuerpo. |
 
 ### 1. 家の地図
@@ -104,7 +104,7 @@
 |---|---|---|
 | Kappy | じゃあ、クリニックに行かないとできないの？ | Entonces, ¿tengo que ir a la clínica para hacer todo esto? |
 | 先生 | クリニックでは手でほぐす。でも大事なのは、家で毎日できること。毎朝12分の動画を一緒にやろう。困りごとがあったら、その困りごとの動画から見てね。 | En la clínica trabajamos con las manos. Pero lo más importante es lo que haces en casa, cada día. Haz conmigo el video de 12 minutos cada mañana. Y si tienes una molestia, empieza por el video de esa molestia. |
-| Kappy | 先生、なんでこれを始めたの？ | Doctor, ¿y por qué empezó con todo esto? |
+| Kappy | 先生、なんでこれを始めたの？ | Yoshi sensei, ¿y por qué empezó con todo esto? |
 | 先生 | 頑張りすぎて、ぼく自身の体が止まったことがあるんだ。その話は本に書いたよ。 | Porque una vez me esforcé tanto que mi propio cuerpo se detuvo. Esa historia la conté en un libro. |
 | Kappy | ローンより気になる…。 | Eso me interesa más que mi hipoteca… |
 
